@@ -1,0 +1,45 @@
+<%- include('menu') %>
+
+<div class="container d-flex justify-content-center my-5">
+  <div class="card shadow-sm" style="max-width: 520px; width: 100%">
+    <div class="card-body">
+      <h4 class="card-title mb-3">Register</h4>
+
+      <form action="/registerAction" method="post" class="row g-3">
+        <div class="col-12">
+          <input
+            type="text"
+            name="name"
+            class="form-control"
+            placeholder="Username"
+            required
+          />
+        </div>
+
+        <div class="col-12">
+          <input
+            type="email"
+            name="email_id"
+            class="form-control"
+            placeholder="Email"
+            required
+          />
+        </div>
+
+        <div class="col-12">
+          <input
+            type="password"
+            name="password"
+            class="form-control"
+            placeholder="Password"
+            required
+          />
+        </div>
+
+        <div class="col-12 d-grid">
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
